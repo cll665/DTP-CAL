@@ -1,0 +1,19 @@
+# Python 3.8; install PyTorch/torchvision and pydensecrf as shown in README.md.
+numpy==1.24.4
+Pillow==9.1.1
+ftfy==6.2.3
+regex==2024.11.6
+imageio==2.26.0
+matplotlib==3.5.2
+scipy==1.10.1
+scikit-image==0.19.3
+scikit-learn==1.0.2
+joblib==1.4.2
+mmcv==1.7.1
+timm==0.6.12
+opencv-python==4.8.1.78
+tensorboard==2.11.2
+texttable==1.6.7
+tqdm==4.65.0
+packaging==21.3
+setuptools==75.3.4
